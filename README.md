@@ -1,5 +1,5 @@
 # Student Grade Tracker
-A simple Java program I built for my CodeAlpha internship (Task 1). It runs in the console and helps you keep track of student grades.
+A simple Java program I built for my CodeAlpha internship. It runs in the console and helps you keep track of student grades.
 
 ## What it can do
 - Add new students and their grades
